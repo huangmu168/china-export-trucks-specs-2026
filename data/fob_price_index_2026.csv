@@ -1,0 +1,10 @@
+segment,typical_export_spec,fob_usd_min,fob_usd_max,emission_baseline,catalog_url
+Light Cargo Truck (4x2),"3-6T, 120-160 HP, LHD/RHD",12500,24000,Euro II-VI,https://trucks.yundatahome.com/en/type/light-truck
+6x4 Tractor Truck (Standard),"380-430 HP (HOWO / SHACMAN / FAW / Dongfeng)",32000,46000,Euro II-V,https://trucks.yundatahome.com/en/type/tractor-truck
+6x4 Flagship Tractor (AMT),"500-560 HP (SITRAK G7S / X6000 / J7 / GX + Retarder)",48000,68000,Euro V-VI,https://trucks.yundatahome.com/en/type/tractor-truck
+6x4 / 8x4 Dump Truck,"380-430 HP, 18-25 m3 Tipper Body",34000,54000,Euro II-V,https://trucks.yundatahome.com/en/type/dump-truck
+Electric Light Truck (BEV),"81-107 kWh LFP, 260-340 km, CCS2",24000,39000,Zero Emission,https://trucks.yundatahome.com/en/type/electric-light-truck
+Electric Heavy Tractor (BEV),"355-600 kWh LFP, 250-480 km, Port/Regional",92000,165000,Zero Emission,https://trucks.yundatahome.com/en/type/electric-tractor
+Concrete Mixer (10-12 m3),"6x4/8x4 + Rexroth/PMP Hydraulics",48000,76000,Euro II-V / BEV,https://trucks.yundatahome.com/en/type/mixer-truck
+Wide-Body Mining Dumper,"60T-90T Off-Highway Diesel / BEV",76000,155000,Off-Highway / BEV,https://trucks.yundatahome.com/en/type/mining-dump-truck
+Semi-Trailers (3-4 Axle),"40ft Flatbed / 60-100T Lowbed / 45KL Tanker",10500,36000,NA,https://trucks.yundatahome.com/en/trucks/trailer
